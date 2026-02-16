@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Hesaplayıcı Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <h1>Hesaplayıcı</h1>
+
+    <input type="number" id="num1" placeholder="1. Sayı">
+    <input type="number" id="num2" placeholder="2. Sayı">
+
+    <div class="buttons">
+        <button onclick="calculate('+')">+</button>
+        <button onclick="calculate('-')">-</button>
+        <button onclick="calculate('*')">*</button>
+        <button onclick="calculate('/')">/</button>
+    </div>
+
+    <h2>Sonuç: <span id="result">0</span></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
